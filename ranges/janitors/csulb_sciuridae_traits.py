@@ -12,6 +12,7 @@ class CsulbSciuridaeTraits(BaseJanitor):
         self.copy("lifeStage", "age_class")
 
         self.total_length("tot_length", "length_units")
+        self.tail_length("tail_length", "length_units")
         self.hind_foot_length("hind_foot_length", "length_units")
         self.hind_foot_length("ear_length", "length_units")
         self.body_mass("weight", "weight_units")

@@ -11,7 +11,6 @@ class DmnsRangesTraits(BaseJanitor):
 
         self.variable_traits()
 
-        self.parse("reproductive data")
         self.parse("occurrenceRemarks")
         self.parse("dynamicProperties")
 
@@ -52,7 +51,7 @@ class DmnsRangesTraits(BaseJanitor):
                 case "hind foot with claw":
                     self.hind_foot_length(meas_col, units_col, includes="claw")
                 case "reproductive data":
-                    pass
+                    self.parse("reproductive data")
                 case "sex":
                     self.copy("sex", meas_col)
                 case "tarsus length":

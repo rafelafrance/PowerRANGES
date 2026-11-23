@@ -12,6 +12,6 @@ class CasY1Y2TraitDataOnly(BaseJanitor):
         self.copy("lifeStage", "age class")
 
         self.parse("reproductive condition")
-        self.parse("weight")
+        self.parse("weight", prefix="weight")
         self.parse("trait data (SL-Tail-Hind Foot-Ear)")
         self.parse("other trait remarks")

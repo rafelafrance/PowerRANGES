@@ -17,6 +17,7 @@ class LACMRangesSpecimensUpdatedNewDataDec2025(BaseJanitor):
         self.tail_length("MamTailLength", "length_units")
         self.hind_foot_length("MamHindFoot", "length_units")
         self.ear_length("MamEar", "length_units")
+        self.body_mass("MamWeightG")
         self.body_mass("MamWeight_transcribed", "MamWeight_transcribed_unit")
 
         self.parse("MamReproductive", flag=EMBRYO)

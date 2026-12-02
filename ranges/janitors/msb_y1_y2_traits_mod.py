@@ -12,9 +12,10 @@ class MsbY1Y2TraitsMod(BaseJanitor):
 
         self.from_slots()
 
-        self.parse("reproductive data")
         self.parse("occurrenceRemarks")
         self.parse("dynamicProperties")
+        self.parse("reproductive data")
+        self.parse("unformatted measurements")
 
     def from_slots(self) -> None:
         columns = [
@@ -64,7 +65,7 @@ class MsbY1Y2TraitsMod(BaseJanitor):
                 case "life stage":
                     self.clean["lifeStage"] = self.dirty[meas_col]
                 case "reproductive data":
-                    pass
+                    self.dirty["reproductive data"] = self.dirty[meas_col]
                 case "sex":
                     self.clean["sex"] = self.dirty[meas_col]
                 case "tail length":
@@ -86,7 +87,7 @@ class MsbY1Y2TraitsMod(BaseJanitor):
                         self.dirty[meas_col], self.dirty[units_col]
                     )
                 case "unformatted measurements":
-                    pass
+                    self.dirty["unformatted measurements"] = self.dirty[meas_col]
                 case "weight":
                     self.clean["body_mass"] = self.to_grams(
                         self.dirty[meas_col], self.dirty[units_col]

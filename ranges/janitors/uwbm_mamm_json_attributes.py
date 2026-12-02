@@ -100,7 +100,7 @@ class UwbmMammJsonAttributes(BaseJanitor):
                 case "processing history":
                     pass
                 case "reproductive data":
-                    pass
+                    self.dirty["reproductive data"] = value
                 case "sex":
                     self.clean["sex"] = value
                 case "stomach contents":
@@ -114,7 +114,7 @@ class UwbmMammJsonAttributes(BaseJanitor):
                 case "tragus length":
                     self.clean["tragus_length"] = self.to_mm(value, units)
                 case "unformatted measurements":
-                    pass
+                    self.dirty["unformatted measurements"] = value
                 case "verbatim agent":
                     pass
                 case "verbatim attribute":

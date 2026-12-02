@@ -26,3 +26,4 @@ class UmmzRangesY2FinalMod(BaseJanitor):
 
         self.parse("reproductiveData")
         self.parse("addl_comments")
+        self.parse("verbatim_data")
